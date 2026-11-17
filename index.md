@@ -34,7 +34,7 @@ A message that looks like a bank message but that Baqi cannot read is left out o
 Baqi is not connected to your bank and never asks for your online banking login.
 
 ### 2.4 iPhone
-Baqi does not read your messages on iPhone. On iPhone you add your accounts and transactions manually. There is no service that forwards messages from iPhone to Baqi.
+Baqi reads messages on Android only. On iPhone, Apple doesn't let apps read your messages. You add your accounts and transactions manually.
 
 ### 2.5 Usage and Technical Data
 - Crash reports (see Section 5, Sentry)
@@ -110,7 +110,7 @@ We treat bank message text with extra care:
 - **AI service**: a bank message Baqi cannot read itself may be sent to an AI service (Anthropic) to extract the amount and merchant. Long digit runs (5 digits or more, such as account and card numbers) are hidden before sending, keeping only the last 4. Names and shop names in the message may still be included.
 - **Sharing with the Baqi team**: only if you agree (Section 2.9), a bank-style message Baqi cannot read is sent, unchanged, to the Baqi team so support for that bank can be added. You can also send a report about a single transaction (Section 2.8).
 - Baqi only processes messages that look like bank transaction messages.
-- **iPhone**: Baqi does not read your messages on iPhone (see Section 2.4).
+- **iPhone**: Baqi reads messages on Android only (see Section 2.4).
 - You can stop SMS reading at any time in your phone's settings.
 
 ---
