@@ -1,6 +1,6 @@
 # Privacy Policy — Baqi (باقي)
 
-**Last updated:** November 2026
+**Last updated:** December 2026
 
 ---
 
@@ -29,7 +29,9 @@ On Android, Baqi can read the messages on your phone, but it only processes mess
 
 The text of each bank transaction message is saved in your Baqi account together with the transaction, so Baqi can show you how each transaction was detected. Other users cannot see it.
 
-A message that looks like a bank message but that Baqi cannot read is left out of your transactions. It may first be sent to an AI service (see Section 5), and only if you agree can it be sent to the Baqi team (see Section 2.9).
+The sender name or number of each bank message (for example, the bank's sender name shown on your phone) is also saved with the transaction, so Baqi can tell which sender each message came from. A sender that looks like a phone number is not saved. A transaction you paste or add by hand has no saved sender.
+
+A message that looks like a bank message but that Baqi cannot read is left out of your transactions. It may first be sent to an AI service (see Section 5). It is sent to the Baqi team only if you choose to share it, after you see the exact text (see Section 2.9).
 
 Baqi is not connected to your bank and never asks for your online banking login.
 
@@ -52,14 +54,18 @@ If you ask Baqi to add a bank, it stores the bank name you type, along with your
 If you report a transaction as wrong, Baqi saves your report: the saved message text of that transaction, its merchant, amount and type, the problem types you picked, and any note you typed. You choose to send it. It is used to find and fix mistakes in how Baqi reads bank messages. It is deleted with your account.
 
 ### 2.9 Helping Improve Baqi
-On Android, when Baqi finds a message that looks like it comes from a bank but cannot read it, it asks whether you want to help. If you agree:
-- Baqi sends the message to the Baqi team: the full, unchanged text and the sender name or number it came from. The text can contain amounts, balances, names and parts of account or card numbers.
-- It is used only to teach Baqi to read that bank's messages.
-- Your choice is saved in your account. After you agree, Baqi sends such messages automatically each time it finds one.
+On Android, Baqi lists the bank-style messages it could not read in Settings, under Skipped messages. You can share these with the Baqi team in two ways:
+- **Share one message**: tap "Share this message". Baqi shows you the exact text first and sends it only after you confirm.
+- **Share a batch**: turn on "Help improve Baqi" in Settings (it is off by default). This only lets Baqi offer you a batch. Baqi then shows every text in a review screen, and nothing is sent until you tap the send button. Baqi never sends messages in the background or without your tap.
 
-If you say no, nothing is sent automatically. Baqi may ask about a single message and sends it only if you tap to share it.
+What is sent: the sender name or number and the message text, after Baqi hides on your phone every run of five or more digits (keeping the last four) and the names that follow words such as From and To. This hiding is automatic and may miss some names, so please read the text before you send it. The text can still contain amounts, balances, dates, shop names and any name Baqi did not recognise. Baqi does not send the full, unchanged message.
 
-To withdraw your agreement, email baqi.app.sup@gmail.com from your registered address. We turn sharing off for your account and delete the messages you have already shared.
+It is used only to teach Baqi to read that bank's messages. Each shared text is kept once per account, and each account can keep a limited number of shared messages.
+
+To withdraw, turn "Help improve Baqi" off in Settings and confirm. Sharing stops and the messages you shared are deleted at once, and Baqi shows how many. Messages already used to add support for a bank are deleted too. The support itself stays, as it contains no personal data. You can also email baqi.app.sup@gmail.com from your registered address.
+
+### 2.10 Deleted Transactions
+When you delete a transaction, Baqi keeps a scrambled fingerprint (a hash) of its message, not the message itself, so a later scan does not add it back. It is deleted with your account.
 
 ---
 
@@ -70,7 +76,8 @@ To withdraw your agreement, email baqi.app.sup@gmail.com from your registered ad
 | Display your balance and transaction history | Account and transaction data |
 | Send payment reminders and budget alerts | Loan, subscription, and budget data |
 | Detect transactions automatically | Bank message text (Android) |
-| Help improve how Baqi reads bank messages | Messages you agree to share, and reports you send |
+| Record which sender each bank message came from | Bank message sender name or number (Android; phone-number-like senders are not saved) |
+| Help improve how Baqi reads bank messages | Messages you choose to share (with long numbers and names after labels hidden), and reports you send |
 | Process in-app purchases | Handled by Apple App Store / Google Play — we do not store payment card details |
 | Provide premium features | Subscription status via RevenueCat (linked to your Baqi user ID) |
 
@@ -108,7 +115,7 @@ We treat bank message text with extra care:
 
 - **Android**: messages are read on your phone. The text of each bank transaction message is saved in your account with the transaction, so Baqi can show how it was detected.
 - **AI service**: a bank message Baqi cannot read itself may be sent to an AI service (Anthropic) to extract the amount and merchant. Long digit runs (5 digits or more, such as account and card numbers) are hidden before sending, keeping only the last 4. Names and shop names in the message may still be included.
-- **Sharing with the Baqi team**: only if you agree (Section 2.9), a bank-style message Baqi cannot read is sent, unchanged, to the Baqi team so support for that bank can be added. You can also send a report about a single transaction (Section 2.8).
+- **Sharing with the Baqi team**: only when you choose to share (Section 2.9), a bank-style message Baqi cannot read is sent to the Baqi team so support for that bank can be added. Baqi first hides long numbers and the names that follow labels such as From and To, shows you the exact text, and sends it only after your tap. You can also send a report about a single transaction (Section 2.8).
 - Baqi only processes messages that look like bank transaction messages.
 - **iPhone**: Baqi reads messages on Android only (see Section 2.4).
 - You can stop SMS reading at any time in your phone's settings.
@@ -131,7 +138,7 @@ You have the right to:
 - **Correct** your data — edit any transaction, account, or profile field at any time
 - **Delete** your account and all associated data — Settings → Account → Delete Account, or see the account deletion page
 - **Export** your data — contact us and we will provide a JSON export within 30 days
-- **Withdraw consent** for sharing unrecognized messages (Section 2.9) — email baqi.app.sup@gmail.com from your registered address
+- **Withdraw** from sharing unrecognized messages (Section 2.9) — turn off "Help improve Baqi" in Settings, which deletes what you shared, or email baqi.app.sup@gmail.com from your registered address
 - **Withdraw consent** for SMS reading — disable in device settings at any time
 
 ---
