@@ -67,6 +67,21 @@ To withdraw, turn "Help improve Baqi" off in Settings and confirm. Sharing stops
 ### 2.10 Deleted Transactions
 When you delete a transaction, Baqi keeps a scrambled fingerprint (a hash) of its message, not the message itself, so a later scan does not add it back. It is deleted with your account.
 
+### 2.11 Obligation Links, Obligation Status and Income Type
+When you link a payment to an obligation or loan, Baqi can remember a matching rule for next month: a keyword taken from the merchant or sender of that payment, and an amount tolerance (a percentage). The rule holds no message text, no account numbers and no amounts. It is stored on our servers under your account so suggestions keep working on a new phone.
+
+Baqi also stores what you chose for an obligation: that you paused it (and the date it resumes), skipped it or postponed it for a given month (and the new date), or marked it paid without linking a transaction (and the amount you entered). It also stores the kind of income you set for your monthly figure: job salary, other monthly income, or variable income.
+
+Your choice between the two views of the home card is kept only on your phone and is not sent to us. All of this is deleted with your account.
+
+**ربط الالتزامات وحالتها ونوع الدخل**
+
+عندما تربط دفعة بالتزام أو بقرض، يمكن لباقي أن يحفظ قاعدة مطابقة للشهر القادم، وهي كلمة مأخوذة من اسم التاجر أو المرسل في تلك الدفعة، وهامش مسموح للمبلغ (نسبة مئوية). لا تحتوي القاعدة على نص رسالة ولا أرقام حسابات ولا مبالغ، وتحفظ على خوادمنا ضمن حسابك ليستمر عمل الاقتراحات على هاتف جديد.
+
+يحفظ باقي أيضا ما اخترته لكل التزام: إيقافه (وتاريخ استئنافه)، أو تخطيه أو تأجيله في شهر معين (والتاريخ الجديد)، أو تسجيله مدفوعا دون ربط معاملة (والمبلغ الذي أدخلته). ويحفظ كذلك نوع الدخل الذي حددته لرقمك الشهري: راتب وظيفة، أو دخل شهري آخر، أو دخل متغير.
+
+أما اختيارك بين عرضي بطاقة الصفحة الرئيسية فيحفظ على هاتفك فقط ولا يرسل إلينا. تحذف هذه البيانات كلها عند حذف حسابك.
+
 ---
 
 ## 3. How We Use Your Data
@@ -185,7 +200,7 @@ Open Settings → Account → Delete Account and type your email to confirm. You
 
 ### What is deleted
 
-Your Baqi account and sign-in record, and everything saved under it: accounts, transactions including the saved text of bank messages, loans, goals, budgets, obligations, receivables, notifications, reports and requests you sent, and your settings. For email requests, we delete it within 30 days of your request.
+Your Baqi account and sign-in record, and everything saved under it: accounts, transactions including the saved text of bank messages, loans, goals, budgets, obligations, receivables, notifications, obligation link rules, your choices on obligations (paused, skipped, postponed or paid), your income type, reports and requests you sent, and your settings. For email requests, we delete it within 30 days of your request.
 
 Crash reports are held by our error-reporting service under its own retention period and are not part of your Baqi account data.
 
