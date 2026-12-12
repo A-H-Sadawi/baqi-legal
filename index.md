@@ -35,6 +35,8 @@ A message that looks like a bank message but that Baqi cannot read is left out o
 
 Baqi is not connected to your bank and never asks for your online banking login.
 
+If you turn on automatic checking in Settings, Baqi looks for new bank messages when you open the app or return to it, using the same rules as a manual scan. It is off until you turn it on, and you can turn it off at any time.
+
 ### 2.4 iPhone
 Baqi reads messages on Android only. On iPhone, Apple doesn't let apps read your messages. You add your accounts and transactions manually.
 
