@@ -72,21 +72,36 @@ When you delete a transaction, Baqi keeps a scrambled fingerprint (a hash) of it
 ### 2.11 Obligation Links, Obligation Status and Income Type
 When you link a payment to an obligation or loan, Baqi can remember a matching rule for next month: a keyword taken from the merchant or sender of that payment, and an amount tolerance (a percentage). The rule holds no message text, no account numbers and no amounts. It is stored on our servers under your account so suggestions keep working on a new phone.
 
-Baqi also stores what you chose for an obligation: that you paused it (and the date it resumes), skipped it or postponed it for a given month (and the new date), or marked it paid without linking a transaction (and the amount you entered). It also stores the kind of income you set for your monthly figure: job salary, other monthly income, or variable income.
+Baqi also stores what you chose for an obligation: that you paused it (and the date it resumes), skipped it or postponed it for a given month (and the new date), or marked it paid without linking a transaction (and the amount you entered), or marked it as paid from outside your accounts. A loan installment can be postponed in the same way. It also stores the kind of income you set for your monthly figure: job salary, other monthly income, or variable income.
 
 When Baqi asks what a deposit is (your salary, a fixed monthly income, one-time income, or a transfer between your own accounts), it remembers your answer so it does not ask twice. Only the identifier of that transaction, your chosen answer and the time you answered are stored. The answer holds no message text, no sender name, no amount and no date. It is stored on our servers under your account and on your phone.
 
-Your choice between the two views of the home card is kept only on your phone and is not sent to us. All of this is deleted with your account.
+When you split a cash withdrawal across your obligations, Baqi stores, for each obligation, the amount you assigned from that withdrawal and the obligation's name, together with the identifier of the withdrawal. No message text is stored with it.
+
+Two settings of the home card are stored on our servers under your account: the view you chose (what you have, or what is available to spend), and which of your accounts count toward your daily spending. All of this is deleted with your account.
 
 **ربط الالتزامات وحالتها ونوع الدخل**
 
 عندما تربط دفعة بالتزام أو بقرض، يمكن لباقي أن يحفظ قاعدة مطابقة للشهر القادم، وهي كلمة مأخوذة من اسم التاجر أو المرسل في تلك الدفعة، وهامش مسموح للمبلغ (نسبة مئوية). لا تحتوي القاعدة على نص رسالة ولا أرقام حسابات ولا مبالغ، وتحفظ على خوادمنا ضمن حسابك ليستمر عمل الاقتراحات على هاتف جديد.
 
-يحفظ باقي أيضا ما اخترته لكل التزام: إيقافه (وتاريخ استئنافه)، أو تخطيه أو تأجيله في شهر معين (والتاريخ الجديد)، أو تسجيله مدفوعا دون ربط معاملة (والمبلغ الذي أدخلته). ويحفظ كذلك نوع الدخل الذي حددته لرقمك الشهري: راتب وظيفة، أو دخل شهري آخر، أو دخل متغير.
+يحفظ باقي أيضا ما اخترته لكل التزام: إيقافه (وتاريخ استئنافه)، أو تخطيه أو تأجيله في شهر معين (والتاريخ الجديد)، أو تسجيله مدفوعا دون ربط معاملة (والمبلغ الذي أدخلته)، أو تسجيله مدفوعا من خارج حساباتك. ويمكنك تأجيل قسط القرض بالطريقة نفسها. ويحفظ كذلك نوع الدخل الذي حددته لرقمك الشهري: راتب وظيفة، أو دخل شهري آخر، أو دخل متغير.
 
 عندما يسألك باقي عن ماهية إيداع ما (راتبك، أو دخل شهري ثابت، أو دخل لمرة واحدة، أو تحويل بين حساباتك)، يحفظ إجابتك حتى لا يكرر السؤال. يحفظ معرف تلك العملية وإجابتك والوقت الذي أجبت فيه فقط، ولا تتضمن الإجابة نص رسالة ولا اسم مرسل ولا أي مبلغ ولا تاريخ. تحفظ على خوادمنا ضمن حسابك وعلى هاتفك.
 
-أما اختيارك بين عرضي بطاقة الصفحة الرئيسية فيحفظ على هاتفك فقط ولا يرسل إلينا. تحذف هذه البيانات كلها عند حذف حسابك.
+عندما توزع سحبا نقديا على التزاماتك، يحفظ باقي لكل التزام المبلغ الذي خصصته له من ذلك السحب واسم الالتزام، مع معرف عملية السحب. ولا يحفظ معها نص رسالة.
+
+يحفظ على خوادمنا ضمن حسابك إعدادان لبطاقة الصفحة الرئيسية: العرض الذي اخترته (ما لديك أو المتاح للصرف)، والحسابات التي تُحتسب ضمن مصروفك اليومي. تحذف هذه البيانات كلها عند حذف حسابك.
+
+### 2.12 Store Rules and Icons
+When you choose to always put a store in one category, Baqi saves a rule: the merchant name shown on that transaction, the category you chose, and the time. The rule holds no message text, no account numbers and no amounts. It is stored on our servers under your account, so it keeps working on a new phone, and Baqi uses it to categorize later transactions from the same store. It is deleted with your account.
+
+If you choose an icon or a colour for a store, Baqi saves your choice with the merchant name shown on the transaction. It is stored on our servers under your account and is deleted with your account.
+
+**قواعد المتاجر وأيقوناتها**
+
+عندما تختار تصنيف متجر ما دائما ضمن فئة واحدة، يحفظ باقي قاعدة تتضمن اسم التاجر الظاهر في تلك المعاملة والفئة التي اخترتها ووقت الحفظ. لا تحتوي القاعدة على نص رسالة ولا أرقام حسابات ولا مبالغ، وتحفظ على خوادمنا ضمن حسابك لتستمر على هاتف جديد، ويستخدمها باقي لتصنيف المعاملات اللاحقة من المتجر نفسه. تحذف هذه القاعدة عند حذف حسابك.
+
+إذا اخترت أيقونة أو لونا لمتجر ما، يحفظ باقي اختيارك مع اسم التاجر الظاهر في المعاملة. يحفظ على خوادمنا ضمن حسابك، ويحذف عند حذف حسابك.
 
 ---
 
@@ -206,7 +221,7 @@ Open Settings → Account → Delete Account and type your email to confirm. You
 
 ### What is deleted
 
-Your Baqi account and sign-in record, and everything saved under it: accounts, transactions including the saved text of bank messages, loans, goals, budgets, obligations, receivables, notifications, obligation link rules, your choices on obligations (paused, skipped, postponed or paid), your income type, your answers about deposits, reports and requests you sent, and your settings. For email requests, we delete it within 30 days of your request.
+Your Baqi account and sign-in record, and everything saved under it: accounts, transactions including the saved text of bank messages, loans, goals, budgets, obligations, receivables, notifications, obligation link rules, your choices on obligations (paused, skipped, postponed or paid), your income type, your answers about deposits, your home-card choices (view and daily spending accounts), the amounts you assigned from cash withdrawals, your store rules and store icons, reports and requests you sent, and your settings. For email requests, we delete it within 30 days of your request.
 
 Crash reports are held by our error-reporting service under its own retention period and are not part of your Baqi account data.
 
