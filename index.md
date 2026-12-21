@@ -242,7 +242,6 @@ We do not sell your data. We share data only with the following service provider
 | RevenueCat | Subscription management | Your Baqi user ID and purchase status |
 | Sentry | Crash reports | Your user ID, a random installation ID, app version, device type and technical details of an error. Baqi's code does not attach message text to error reports. |
 | Expo (EAS Update) | Delivering app updates | When the app checks for an update: a random ID for this installation, operating system, app and update version, and IP address, as with any internet connection. After a failed launch it may also send the technical error text and the IDs of the updates that failed. This ID is not linked to your Baqi account. Expo processes this data in the United States. |
-| Clearbit | Merchant and service logos | The website domain of a merchant or service, so its logo can be shown |
 | Apple App Store / Google Play | In-app purchases | Handled entirely by Apple/Google |
 
 **مشاركة البيانات**
@@ -256,7 +255,6 @@ We do not sell your data. We share data only with the following service provider
 | RevenueCat | إدارة الاشتراكات | معرف المستخدم الخاص بك في باقي وحالة الشراء |
 | Sentry | تقارير الأعطال | معرف المستخدم ومعرف عشوائي للتثبيت وإصدار التطبيق ونوع الجهاز والتفاصيل التقنية للخطأ. ولا ترفق برمجة باقي نص الرسائل بتقارير الأخطاء. |
 | Expo (خدمة EAS Update) | إيصال تحديثات التطبيق | عند فحص التطبيق وجود تحديث: معرف عشوائي خاص بهذا التثبيت، ونوع نظام التشغيل، ومعلومات إصدار التطبيق والتحديث، وعنوان IP كأي اتصال بالإنترنت. وبعد تعذر تشغيل التطبيق قد يرسل كذلك نص الخطأ التقني ومعرفات التحديثات التي تعذر تشغيلها. ولا يرتبط هذا المعرف بحسابك في باقي. وتعالج Expo هذه البيانات في الولايات المتحدة. |
-| Clearbit | شعارات المتاجر والخدمات | عنوان موقع المتجر أو الخدمة، لعرض شعاره |
 | Apple App Store / Google Play | عمليات الشراء داخل التطبيق | تتولاها Apple أو Google بالكامل |
 
 ---
