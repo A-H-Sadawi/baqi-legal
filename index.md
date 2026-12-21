@@ -86,6 +86,7 @@ Baqi reads messages on Android only. On iPhone, Apple doesn't let apps read your
 - Crash reports (see Section 5, Sentry)
 - When you run a message scan during setup, Baqi records your phone's model and manufacturer, the Android version, the app version, whether SMS permission was granted, whether the scan finished or failed, and the error text if it failed
 - Baqi records the build number and platform of the app you have installed, and roughly when you last opened it
+- The app checks for updates through Expo and sends it a random ID for this installation and technical details about the app version (see Section 5).
 - We do not use advertising identifiers or third-party analytics trackers
 
 **بيانات الاستخدام والبيانات التقنية**
@@ -93,6 +94,7 @@ Baqi reads messages on Android only. On iPhone, Apple doesn't let apps read your
 - تقارير الأعطال (انظر القسم 5، خدمة Sentry)
 - عند إجراء فحص للرسائل أثناء الإعداد، يسجل باقي طراز هاتفك والشركة المصنعة له، وإصدار أندرويد، وإصدار التطبيق، وهل منح إذن الرسائل النصية، وهل اكتمل الفحص أو فشل، ونص الخطأ إن فشل
 - يسجل باقي رقم البناء ومنصة التطبيق المثبت لديك، ووقت آخر فتح له على وجه التقريب
+- يفحص التطبيق وجود تحديثات عبر خدمة Expo، ويرسل إليها معرفا عشوائيا خاصا بهذا التثبيت ومعلومات تقنية عن إصدار التطبيق (انظر القسم 5)
 - لا نستخدم معرفات الإعلانات ولا أدوات تتبع تحليلية من أطراف أخرى
 
 ### 2.6 In-App Guide
@@ -238,7 +240,8 @@ We do not sell your data. We share data only with the following service provider
 | Supabase | Database hosting | All app data (encrypted at rest by the hosting provider), including the saved text of your bank transaction messages |
 | Anthropic (AI service) | Reading bank messages Baqi cannot read itself | When Baqi cannot read a bank message itself, the text of that message may be sent to extract the amount and the merchant. Names, shop names and numbers in the message may be included. This happens automatically during a scan. Long digit runs (5 digits or more, such as account and card numbers) are hidden before sending, keeping only the last 4. Baqi's server code does not save or log the message text it passes to this service. |
 | RevenueCat | Subscription management | Your Baqi user ID and purchase status |
-| Sentry | Crash reports | Your user ID, app version, device type and technical details of an error. Baqi's code does not attach message text to error reports. |
+| Sentry | Crash reports | Your user ID, a random installation ID, app version, device type and technical details of an error. Baqi's code does not attach message text to error reports. |
+| Expo (EAS Update) | Delivering app updates | When the app checks for an update: a random ID for this installation, operating system, app and update version, and IP address, as with any internet connection. After a failed launch it may also send the technical error text and the IDs of the updates that failed. This ID is not linked to your Baqi account. Expo processes this data in the United States. |
 | Clearbit | Merchant and service logos | The website domain of a merchant or service, so its logo can be shown |
 | Apple App Store / Google Play | In-app purchases | Handled entirely by Apple/Google |
 
@@ -251,7 +254,8 @@ We do not sell your data. We share data only with the following service provider
 | Supabase | استضافة قاعدة البيانات | جميع بيانات التطبيق (مشفرة أثناء التخزين من مزود الاستضافة)، ومنها النص المحفوظ لرسائل معاملاتك البنكية |
 | Anthropic (خدمة ذكاء اصطناعي) | قراءة الرسائل البنكية التي لا يستطيع باقي قراءتها بنفسه | عندما لا يستطيع باقي قراءة رسالة بنكية بنفسه، قد يرسل نصها لاستخراج المبلغ واسم التاجر. وقد تتضمن الرسالة أسماء أشخاص وأسماء متاجر وأرقاما. ويحدث ذلك تلقائيا أثناء الفحص. وتخفى سلاسل الأرقام الطويلة (خمسة أرقام أو أكثر، مثل أرقام الحسابات والبطاقات) قبل الإرسال، مع إبقاء آخر أربعة أرقام فقط. ولا تحفظ برمجة خادم باقي نص الرسالة الذي تمرره إلى هذه الخدمة ولا تسجله. |
 | RevenueCat | إدارة الاشتراكات | معرف المستخدم الخاص بك في باقي وحالة الشراء |
-| Sentry | تقارير الأعطال | معرف المستخدم وإصدار التطبيق ونوع الجهاز والتفاصيل التقنية للخطأ. ولا ترفق برمجة باقي نص الرسائل بتقارير الأخطاء. |
+| Sentry | تقارير الأعطال | معرف المستخدم ومعرف عشوائي للتثبيت وإصدار التطبيق ونوع الجهاز والتفاصيل التقنية للخطأ. ولا ترفق برمجة باقي نص الرسائل بتقارير الأخطاء. |
+| Expo (خدمة EAS Update) | إيصال تحديثات التطبيق | عند فحص التطبيق وجود تحديث: معرف عشوائي خاص بهذا التثبيت، ونوع نظام التشغيل، ومعلومات إصدار التطبيق والتحديث، وعنوان IP كأي اتصال بالإنترنت. وبعد تعذر تشغيل التطبيق قد يرسل كذلك نص الخطأ التقني ومعرفات التحديثات التي تعذر تشغيلها. ولا يرتبط هذا المعرف بحسابك في باقي. وتعالج Expo هذه البيانات في الولايات المتحدة. |
 | Clearbit | شعارات المتاجر والخدمات | عنوان موقع المتجر أو الخدمة، لعرض شعاره |
 | Apple App Store / Google Play | عمليات الشراء داخل التطبيق | تتولاها Apple أو Google بالكامل |
 
@@ -399,9 +403,9 @@ Your Baqi account and sign-in record, and everything saved under it: accounts, t
 
 حسابك في باقي وسجل دخولك، وكل ما حفظ ضمنه: الحسابات، والمعاملات ومنها النص المحفوظ للرسائل البنكية، والقروض، والأهداف، والميزانيات، والالتزامات، والمبالغ المستحقة لك، والإشعارات، وقواعد ربط الالتزامات، واختياراتك للالتزامات (الإيقاف أو التخطي أو التأجيل أو الدفع)، ونوع دخلك، وإجاباتك عن الإيداعات، واختياراتك لبطاقة الصفحة الرئيسية (العرض وحسابات المصروف اليومي)، والمبالغ التي خصصتها من السحوبات النقدية، وقواعد المتاجر وأيقوناتها، والبلاغات والطلبات التي أرسلتها، وإعداداتك. ونحذف ما يطلب بالبريد الإلكتروني خلال 30 يوما من طلبك.
 
-Crash reports are held by our error-reporting service under its own retention period and are not part of your Baqi account data.
+Crash reports are held by our error-reporting service under its own retention period and are not part of your Baqi account data. The random installation ID Expo receives on update checks is not linked to your Baqi account, so deleting the account does not delete it.
 
-تقارير الأعطال محفوظة لدى خدمة تقارير الأخطاء وفق مدة احتفاظها الخاصة، وليست جزءا من بيانات حسابك في باقي.
+تقارير الأعطال محفوظة لدى خدمة تقارير الأخطاء وفق مدة احتفاظها الخاصة، وليست جزءا من بيانات حسابك في باقي. معرف التثبيت العشوائي الذي تستلمه Expo عند فحص التحديثات غير مرتبط بحسابك في باقي، ولذلك لا يحذف بحذف الحساب.
 
 ### Your Google Play subscription
 
